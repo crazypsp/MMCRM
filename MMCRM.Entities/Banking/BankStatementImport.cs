@@ -16,5 +16,7 @@ namespace MMCRM.Entities.Banking
         public DateTime ImportedAtUtc { get; set; } = DateTime.UtcNow; // Import zamanı.
 
         public List<BankStatementLine> Lines { get; set; } = new(); // Import içindeki satırlar.
+        public int LineCount { get; set; }
+        public string FileName { get; set; }
     } // BankStatementImport bitti.
 }

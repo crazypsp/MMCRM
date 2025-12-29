@@ -26,5 +26,8 @@ namespace MMCRM.Entities.Jobs
         public DateTime? FinishedAtUtc { get; set; } // Bittiği an.
 
         public string? Error { get; set; } // Hata olduysa hata mesajı.
+        public int Type { get; set; }
+        public int Client { get; set; }
+        public string? Message { get; set; }
     } // BackgroundJob bitti.
 }

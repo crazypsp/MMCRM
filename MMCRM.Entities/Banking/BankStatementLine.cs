@@ -19,5 +19,6 @@ namespace MMCRM.Entities.Banking
         public decimal Balance { get; set; } // Satır sonrası bakiye.
 
         public string? ReferenceNo { get; set; } // Banka referans numarası varsa (opsiyonel).
+        public int RowNo { get; set; }
     } // BankStatementLine bitti.
 }
