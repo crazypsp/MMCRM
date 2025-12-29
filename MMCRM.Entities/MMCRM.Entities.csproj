@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk"> <!-- Bu proje .NET SDK ile derlenecek. -->
+
+  <PropertyGroup> <!-- Proje ayarlarını gruplayan blok. -->
+    <TargetFramework>net9.0</TargetFramework> <!-- Bu library .NET 9 üzerinde çalışacak. -->
+    <ImplicitUsings>enable</ImplicitUsings> <!-- Temel using'ler otomatik eklensin. -->
+    <Nullable>enable</Nullable> <!-- Null güvenliği açık olsun. -->
+  </PropertyGroup> <!-- PropertyGroup bitti. -->
+
+  <ItemGroup> <!-- Framework referansları bu blokta tutulur. -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" /> <!-- IdentityUser/Role gibi tipleri kullanabilmek için ASP.NET Core shared framework ekler. -->
+  </ItemGroup> <!-- ItemGroup bitti. -->
+
+</Project> <!-- Proje dosyası bitti. -->

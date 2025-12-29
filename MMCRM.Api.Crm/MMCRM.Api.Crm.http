@@ -1,0 +1,6 @@
+@MMCRM.Api.Crm_HostAddress = http://localhost:5200
+
+GET {{MMCRM.Api.Crm_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
